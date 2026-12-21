@@ -12,5 +12,6 @@ npm-debug.log*
 coverage
 coverage.info
 
-lib
+lib/*
 !lib/*.d.ts
+!lib/*.d.cts
