@@ -36,7 +36,7 @@ export function handleExtname(filename, extname) {
  * @returns {Promise<import('./index').JsTransformer>}
  */
 export function getTransformer(namePathOrTransformer, debug) {
-  let transform = null
+  let transform
   const t = namePathOrTransformer
   const tName = t
   const tPath = t

@@ -1,7 +1,7 @@
 import js from '@eslint/js'
 import globals from 'globals'
 import prettier from 'eslint-config-prettier'
-import pluginImport from 'eslint-plugin-import'
+import pluginImport from 'eslint-plugin-import-x'
 import pluginNode from 'eslint-plugin-n'
 
 const config = [
